@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <title>Muusikaline Pilt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Sünteetiline Helimaastik</h1>
+    <p>"Vead ongi osa kunstist"</p>
+
+    <div class="controls">
+        <input type="file" id="file-input" accept="image/*" style="display: none;">
+        <button onclick="document.getElementById('file-input').click()">📁 Lae foto</button>
+        <button id="play-btn" disabled>▶ Mängi muusikat</button>
+        <button id="stop-btn" disabled>⏹ Peata</button>
+        <button id="glitch-btn" class="btn-glitch" disabled>⚡ GLITCH</button>
+        <button id="record-btn" disabled>🔴 Salvesta Video</button>
+    </div>
+
+
+    <div class="canvas-container" id="art-board">
+        <canvas id="image-canvas" width="600" height="400"></canvas>
+        <div id="laser"></div>
+    </div>
+
+    <canvas id="visualizer"></canvas>
+
+    <h3 style="margin-top: 30px;">Ajalugu</h3>
+    <div id="gallery"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
